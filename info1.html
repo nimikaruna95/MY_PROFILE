@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #e6f2ff;  
+            color: #333;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            background-color: #004080;  
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            position: relative;
+        }
+        header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            border: 3px solid white;
+            object-fit: cover;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+            padding-left: 150px;
+        }
+        header p {
+            font-style: italic;
+            margin-top: 5px;
+            padding-left: 150px;
+        }
+        section {
+            background-color: #cce0ff; 
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px #a3bffa;
+        }
+        h2 {
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+            color: #003366;
+            margin-top: 0;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .contact-info p {
+            margin: 4px 0;
+        }
+        .declaration {
+            font-style: italic;
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+            color: #555;
+            background-color: #cce0ff;
+            border-radius: 10px;
+            box-shadow: 0 0 8px #a3bffa;
+        }
+        a {
+            color: #003366;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="photo.jpg" alt="Nimisha K Photo" />
+    <h1>Nimisha K</h1>
+    <p>Data Analyst | Python | SQL Developer | BI tools </p>
+</header>
+
+<section class="contact-info">
+    <h2>Personal Details</h2>
+    <p>Phone: +91 8870421228</p>
+    <p>Email: nimijayan97@gmail.com</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/nimisha-k-1b166b128" target="_blank">www.linkedin.com/in/nimisha-k-1b166b128</a></p>
+    <p>Github: <a href="https://github.com/nimikaruna95" target="_blank">https://github.com/nimikaruna95</a></p>
+    <p>Location: India, Tamilnadu, Vellore District, Gudiyattam</p>
+</section>
+
+<section class="qualifications">
+    <h2>Qualifications</h2>
+    <ul>
+        <li>M.E in Wireless Technology, Madras Institute of Technology, Chennai, 2021</li>
+        <li>B.E in Electronics and Communication Engineering, R.M.D Engineering College, Chennai, 2018</li>
+        <li>Higher Secondary School, Adhiyaman Matric Higher Secondary School, Uthangarai, 2014</li>
+        <li>SSLC, ST.Johns Matric Higher Secondary School, Gudiyattam, 2012</li>
+    </ul>
+</section>
+
+<section class="certifications-courses">
+    <h2>Certifications / Courses</h2>
+    <ul>
+        <li>Basic Java - Sololearn, 2017</li>
+        <li>Certified Data Analyst - Green Technologies, 2021-2022
+            <ul>
+                <li>Skills: Power BI, Tableau, Python, SQL</li>
+            </ul>
+        </li>
+        <li>Basic CCNA Course (3 modules) - Anna University, 2022-2024</li>
+        <li>Full Stack Developer - Self Learn, 2024</li>
+        <li>Data Science - GUVI, Currently pursuing</li>
+    </ul>
+</section>
+
+<section class="projects">
+    <h2>Projects</h2>
+    <ul>
+        <li><strong>Basic Product Webpage</strong><br/>
+            Created a responsive product webpage using HTML and CSS showcasing foundational web development skills.
+        </li>
+        <li><strong>Redbus Data Scraping with Selenium & Dynamic Filtering using Streamlit</strong><br/>
+            Automated bus travel data extraction from Redbus using Selenium and developed a Streamlit app for dynamic filtering and visualization to aid transport sector decisions.
+        </li>
+        <li><strong>Exploratory Data Analysis for Global Electronics</strong><br/>
+            Analyzed customer, product, sales, and store data to optimize marketing and inventory strategies, incorporating currency exchange analysis.
+        </li>
+        <li><strong>Emotion Detection from Uploaded Images</strong><br/>
+            Developed a Streamlit application integrating CNN-based emotion classification from uploaded images with facial detection and feature extraction for real-time accurate predictions.
+        </li>
+        <li><strong>Audible Insights: Intelligent Book Recommendations</strong><br/>
+            Built a book recommendation system using NLP, clustering, and multiple recommendation models, deployed on AWS with a user-friendly Streamlit interface for personalized suggestions.
+        </li>
+        <li><strong>Flight Price and Customer Satisfaction Prediction</strong><br/>
+            Created regression and classification models for flight price prediction and customer satisfaction, with data preprocessing, MLflow tracking, and a multi-page Streamlit app for interactive user predictions.
+        </li>
+        <li><strong>Plant Disease Detection from Images</strong><br/>
+            Developed a Streamlit app applying CNNs to classify diseases from plant leaf images. Handled preprocessing, model training on Kaggle datasets, and deployment for practical agricultural use.
+        </li>
+    </ul>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Programming Languages: Java, Python</li>
+        <li>Web Technologies: HTML, CSS, Django, REST API, Streamlit</li>
+        <li>Data Scraping & Automation: Selenium</li>
+        <li>Machine Learning & Deep Learning:
+            <ul>
+                <li>Convolutional Neural Networks (CNN) for image emotion detection and plant disease detection</li>
+                <li>Regression and Classification models for flight pricing and customer satisfaction prediction</li>
+                <li>Model experimentation and tracking using MLflow</li>
+                <li>Transfer Learning and Image Preprocessing (resizing, normalization, augmentation)</li>
+            </ul>
+        </li>
+        <li>Data Analysis & Visualization: Pandas, NumPy, Matplotlib, Seaborn, Streamlit visualizations</li>
+        <li>Natural Language Processing: Text preprocessing, clustering, recommendation models</li>
+        <li>Databases & Data Handling: MySQL, Oracle Database, PostgreSQL, MongoDB, CSV data processing</li>
+        <li>Cloud & Deployment: AWS EC2, AWS S3, Streamlit app deployment</li>
+        <li>Tools & Libraries: Git, Dlib, Mediapipe, Torchvision, OpenCV, TensorFlow, Keras, PyTorch, AWS</li>
+    </ul>
+</section>
+
+<section class="declaration">
+    <p>I hereby declare that the information provided above is true and correct to the best of my knowledge and belief. I am willing to relocate if needed.</p>
+    <p>Date: November 20, 2025</p>
+</section>
+
+</body>
+</html>
